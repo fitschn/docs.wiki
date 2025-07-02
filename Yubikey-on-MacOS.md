@@ -48,12 +48,27 @@ no-allow-external-cache
 
 `vi ~/.gnupg/scdaemon.conf`
 ```
-isable-ccid
+disable-ccid
 ```
 
 ## Import GPG keys
 
-There is no option to extract the public key part directly from the Yubikey. So you have to get the public key from another system or Webservice like Github before.
+There is no option to extract the public key part directly from the Yubikey. So you have to get the public key from another system or webservice like Github.
 
+Save the public key to a file called `/tmp/my-gpg.pub` and import the key:
 
+```bash
+gpg --import /tmp/my-gpg.pub
+```
+
+Now we have to trust the key:
+
+```bash
+gpg --edit-key KEYID # get the KEYID from "gpg --list-keys"
+
+# optional: select UID you want to trust, if multiple are available
+gpg> uid 1
+gpg> trust # Choose the highest trust level and confirm
+gpg> quit
+```
 
