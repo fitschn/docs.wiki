@@ -15,6 +15,10 @@ Now we add an auto-start item to our system:
 ```bash
 mkdir ~/Library/LaunchAgents # If it not exists already
 curl -L https://raw.githubusercontent.com/fitschn/docs/refs/heads/main/yubikey-lock-mac/custom.user.gpg.reload.plist -o ~/Library/LaunchAgents/custom.user.gpg.reload.plist
+
+# Check the content of the plist file and change your username and script path accordingly,
+# before running the next command.
+
 launchctl load -w ~/Library/LaunchAgents/custom.user.gpg.reload.plist
 ```
 
