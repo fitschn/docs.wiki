@@ -1,6 +1,6 @@
-Welcome to the docs wiki!
+## Welcome to the docs wiki!
 
-Hey you find some tutorials regarding:
+In the wiki you find some tutorials regarding:
 
 * Yubikeys
 * GPG Keys
