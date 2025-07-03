@@ -20,7 +20,7 @@ brew install yubico-piv-tool
 **Slot 9a - SSH:**
 
 > [!NOTE]
-> We are using ECCP384 algorithm for key, as ED25519 isn't support with our Yubikey firmware
+> We are using ECCP384 algorithm for key, as ED25519 isn't supported with our Yubikey firmware
 
 ```bash
 # Generate a new key
