@@ -72,3 +72,24 @@ gpg> trust # Choose the highest trust level and confirm
 gpg> quit
 ```
 
+## Configure git signing
+
+Unfortunately, only one GPG key can be configured as signing key for git unless you configure it dynamically via a git pre-commit hook.
+
+```bash
+gpg --list-secret-keys --keyid-format=long # get the KEYID
+git config --global user.signingkey ABC123DEF4567890
+git config --global commit.gpgsign true # Sign all commits by default
+```
+
+## Configure ssh
+
+Most of the settings are already in place. We just need to export the SSH auth socket and (re-)start the gpg ssh agent:
+
+```bash
+export SSH_AUTH_SOCK=$HOME/.gnupg/S.gpg-agent.ssh # Make sure to add this to your bash/zsh/fish profile
+killall gpg-agent
+gpgconf --launch gpg-agent
+```
+
+The first time you use it, it will ask for the PIN.
