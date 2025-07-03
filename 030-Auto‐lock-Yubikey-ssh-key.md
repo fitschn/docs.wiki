@@ -7,7 +7,7 @@ Get the swift script from the repo, put it in your home directory and compile it
 ```bash
 mkdir ~/Apps
 curl -L https://raw.githubusercontent.com/fitschn/docs/refs/heads/main/yubikey-lock-mac/gpg-agent-reload-on-lock.swift -o ~/Apps/gpg-agent-reload-on-lock.swift
-swiftc ~/Apps/gpg-agent-reload-on-lock.swift ~/Apps/gpg-agent-reload-on-lock
+swiftc ~/Apps/gpg-agent-reload-on-lock.swift -o ~/Apps/gpg-agent-reload-on-lock
 ```
 
 Now we add an auto-start item to our system:
