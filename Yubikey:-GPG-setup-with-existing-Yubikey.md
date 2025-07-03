@@ -1,5 +1,3 @@
-# GPG: Setup new Mac with existing Yubikey
-
 This will configure the system to use the GPG keys on the Yubikey for Git signing and also ssh. At the same time it's still possible to use the PIV interface of the Yubikey for user login on the Mac.
 
 ## Requirements
